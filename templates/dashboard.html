@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <div class="sidebar">
+        <h2>Ag Elevate</h2>
+        <ul>
+            <li><a href="#">📈 Dashboard</a></li>
+            <li><a href="#">🚚 Inventory</a></li>
+            <li><a href="#">💰 finance</a></li>
+            <li><a href="#">⚙ Settings</a></li>
+            <li><a href="/logout">🚪 Logout</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h1>Welcome to Dashboard</h1>
+        <p>You are successfully logged in.</p>
+    </div>
+
+</div>
+
+{% endblock %}
